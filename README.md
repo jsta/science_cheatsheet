@@ -11,7 +11,7 @@
 |Repeatable|Democratic|
 |Verifiable|Able to solve most problems|
 |Open to change|A collection of facts|
-|Communication of human expertise|Machine-generated outputs|
+|Communication of human expertise|Non-understood machine outputs|
 |Ideas, code, and data|Ceremonial badges, checklists, artifacts|
 |Deliberate, substantive|Empty marketing, spam|
 |A community of humans|A lone human and a chatbot|
