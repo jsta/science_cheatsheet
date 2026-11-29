@@ -14,7 +14,7 @@
 |Communication of human expertise|Non-understood machine outputs|
 |Ideas, code, and data|Ceremonial badges, checklists, artifacts|
 |Deliberate, substantive|Empty marketing, spam|
-|A community of humans|A lone human and a chatbot|
+|A community of humans|A lone human and machine outputs|
 ||Based upon the Scientific Method|
 
 This is a non-comprehensive list. Additional phrases can be added.
