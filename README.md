@@ -6,7 +6,7 @@
 |Testable|Certain|
 |Measurable|Fair|
 |Made stronger by different lines of evidence|A search for truth|
-|A search for understanding|Based on belief|
+|A search for human understanding|Based on belief|
 |Observable|Based upon proof|
 |Repeatable|Democratic|
 |Verifiable|Able to solve most problems|
