@@ -14,7 +14,7 @@
 |Communication of human expertise|Inscrutable machine outputs|
 |Ideas, code, and data|Ceremonial badges, checklists, artifacts|
 |Deliberate, substantive|Empty marketing, spam|
-|A community of humans|A lone human genius and their machine outputs|
+|A community of humans|A lone human and their machine outputs|
 ||Based upon the Scientific Method|
 
 This is a non-comprehensive list. Additional phrases can be added.
