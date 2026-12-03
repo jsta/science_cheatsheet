@@ -11,9 +11,9 @@
 |Repeatable|Democratic|
 |Verifiable|Able to solve most problems|
 |Open to change|A collection of facts|
-|Communication of human expertise|Inscrutable machine output cargo cults|
+|Communication of human expertise|Inscrutable machine outputs|
 |Ideas, code, and data|Ceremonial badges, checklists, artifacts|
-|Deliberate, substantive|Empty marketing, spam|
+|Deliberate, substantive|Empty marketing, spam, machine cargo cults|
 |A community of humans|A lone human and their machine outputs|
 ||Based upon the Scientific Method|
 
