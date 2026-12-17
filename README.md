@@ -11,6 +11,7 @@
 |Repeatable|Democratic|
 |Verifiable|Able to solve most problems|
 |Open to change|A collection of facts|
+|A process|An output|
 |Communication of human expertise|Inscrutable machine outputs|
 |Ideas, code, and data|Ceremonial badges, checklists, artifacts|
 |Deliberate, substantive|Empty marketing, spam, machine cargo cults|
