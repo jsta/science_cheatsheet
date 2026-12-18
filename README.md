@@ -12,9 +12,9 @@
 |Verifiable|Able to solve most problems|
 |Open to change|A collection of facts|
 |A process|An output|
-|Communication of human expertise|Inscrutable machine outputs|
+|Communication of human expertise|Inscrutable machine creations|
 |Ideas, code, and data|Ceremonial badges, checklists, artifacts|
-|Deliberate, substantive|Empty marketing, spam, machine cargo cults|
+|Deliberate, substantive|Empty marketing, spam, cargo cults|
 |A community of humans|A lone human and their machine outputs|
 ||Based upon the Scientific Method|
 
